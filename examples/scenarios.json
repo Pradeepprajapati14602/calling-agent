@@ -1,0 +1,156 @@
+{
+  "categories": {
+    "healthcare": [
+      {
+        "name": "Appointment Confirmation",
+        "category": "Healthcare",
+        "call_purpose": "Schedule a follow-up appointment",
+        "context_json": {
+          "customer_name": "Rahul",
+          "phone": "+91 9004523829",
+          "appointment_date": "2025-12-15",
+          "service": "Health checkup",
+          "doctor_name": "Dr. Sharma"
+        }
+      },
+      {
+        "name": "Health Checkup Reminder",
+        "category": "Healthcare",
+        "call_purpose": "Health checkup appointment confirmation",
+        "context_json": {
+          "customer_name": "Pradeep",
+          "phone": "+91 9004523829",
+          "appointment_date": "2025-12-15",
+          "service": "Health Checkup",
+          "doctor_name": "Dr. Sharma",
+          "hospital": "City Hospital"
+        }
+      },
+      {
+        "name": "Insurance Verification",
+        "category": "Healthcare",
+        "call_purpose": "Verify insurance details",
+        "context_json": {
+          "customer_name": "राज कुमार",
+          "phone": "+91 9004523829",
+          "policy_number": "POL987654",
+          "expiry_date": "2026-03-31",
+          "premium_amount": "15000"
+        }
+      }
+    ],
+    "ecommerce": [
+      {
+        "name": "Order Confirmation",
+        "category": "E-commerce",
+        "call_purpose": "Confirm your recent order",
+        "context_json": {
+          "customer_name": "Sneha",
+          "phone": "+91 9004523829",
+          "order_id": "ORD123456",
+          "product": "Washing Machine",
+          "delivery_date": "2025-12-12"
+        }
+      },
+      {
+        "name": "Payment Reminder",
+        "category": "E-commerce",
+        "call_purpose": "Discuss pending payment",
+        "context_json": {
+          "customer_name": "Priya",
+          "phone": "+91 9004523829",
+          "amount": "5000",
+          "due_date": "2025-12-10",
+          "invoice_number": "INV-2025-001"
+        }
+      },
+      {
+        "name": "Feedback Collection",
+        "category": "E-commerce",
+        "call_purpose": "Collect feedback on recent service",
+        "context_json": {
+          "customer_name": "Amit",
+          "phone": "+91 9004523829",
+          "service": "AC Repair",
+          "service_date": "2025-12-05",
+          "technician_name": "Vijay"
+        }
+      }
+    ],
+    "real_estate": [
+      {
+        "name": "Property Site Visit",
+        "category": "Real Estate",
+        "call_purpose": "Schedule property site visit",
+        "context_json": {
+          "customer_name": "Rajesh Verma",
+          "phone": "+91 9004523829",
+          "property_type": "3BHK Apartment",
+          "location": "Andheri West, Mumbai",
+          "visit_date": "2025-12-12",
+          "visit_time": "11:00 AM",
+          "property_price": "1.2 Crore",
+          "agent_name": "Vikash"
+        }
+      },
+      {
+        "name": "EMI Payment Reminder",
+        "category": "Real Estate",
+        "call_purpose": "Home loan EMI payment reminder",
+        "context_json": {
+          "customer_name": "Priya Sharma",
+          "phone": "+91 9004523829",
+          "loan_amount": "50 Lakh",
+          "emi_amount": "45000",
+          "due_date": "2025-12-10",
+          "property_address": "Koramangala, Bangalore",
+          "account_number": "XXXX1234"
+        }
+      },
+      {
+        "name": "Property Handover",
+        "category": "Real Estate",
+        "call_purpose": "Schedule property handover and key delivery",
+        "context_json": {
+          "customer_name": "Sneha Reddy",
+          "phone": "+91 9004523829",
+          "property_type": "2BHK Flat",
+          "location": "Hitech City, Hyderabad",
+          "handover_date": "2025-12-15",
+          "flat_number": "A-504",
+          "builder_name": "Prestige Constructions"
+        }
+      },
+      {
+        "name": "New Property Launch",
+        "category": "Real Estate",
+        "call_purpose": "Invite for new property launch event",
+        "context_json": {
+          "customer_name": "Aditya Singh",
+          "phone": "+91 9004523829",
+          "project_name": "Green Valley Residency",
+          "location": "Whitefield, Bangalore",
+          "launch_date": "2025-12-14",
+          "launch_time": "6:00 PM",
+          "property_types": "2BHK, 3BHK, 4BHK",
+          "starting_price": "60 Lakh",
+          "venue": "Taj Hotel, Bangalore"
+        }
+      },
+      {
+        "name": "Property Tax Reminder",
+        "category": "Real Estate",
+        "call_purpose": "Property tax payment reminder",
+        "context_json": {
+          "customer_name": "सुरेश गुप्ता",
+          "phone": "+91 9004523829",
+          "property_address": "Civil Lines, Delhi",
+          "tax_amount": "18500",
+          "due_date": "2025-12-31",
+          "property_id": "DL-CL-2345",
+          "discount_available": "10% छूट 15 दिसंबर तक"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "scenarios": [
+    {
+      "name": "Property Site Visit",
+      "language_style": "simple Hinglish",
+      "call_purpose": "Schedule property site visit",
+      "context_json": {
+        "customer_name": "Rajesh Verma",
+        "phone": "+91 9004523829",
+        "property_type": "3BHK Apartment",
+        "location": "Andheri West, Mumbai",
+        "visit_date": "2025-12-12",
+        "visit_time": "11:00 AM",
+        "property_price": "1.2 Crore",
+        "agent_name": "Vikash"
+      }
+    },
+    {
+      "name": "EMI Payment Reminder",
+      "language_style": "simple Hinglish",
+      "call_purpose": "Home loan EMI payment reminder",
+      "context_json": {
+        "customer_name": "Priya Sharma",
+        "phone": "+91 9004523829",
+        "loan_amount": "50 Lakh",
+        "emi_amount": "45000",
+        "due_date": "2025-12-10",
+        "property_address": "Koramangala, Bangalore",
+        "account_number": "XXXX1234"
+      }
+    },
+    {
+      "name": "Property Documentation",
+      "language_style": "Indian English",
+      "call_purpose": "Complete property registration documents",
+      "context_json": {
+        "customer_name": "Amit Patel",
+        "phone": "+91 9004523829",
+        "property_type": "Villa",
+        "location": "Thaltej, Ahmedabad",
+        "registration_date": "2025-12-18",
+        "registry_office": "Sub-Registrar Office, Ahmedabad",
+        "documents_pending": "Aadhar, PAN, Sale Deed"
+      }
+    },
+    {
+      "name": "Property Handover",
+      "language_style": "simple Hinglish",
+      "call_purpose": "Schedule property handover and key delivery",
+      "context_json": {
+        "customer_name": "Sneha Reddy",
+        "phone": "+91 9004523829",
+        "property_type": "2BHK Flat",
+        "location": "Hitech City, Hyderabad",
+        "handover_date": "2025-12-15",
+        "flat_number": "A-504",
+        "builder_name": "Prestige Constructions"
+      }
+    },
+    {
+      "name": "Rental Agreement Renewal",
+      "language_style": "simple Hinglish",
+      "call_purpose": "Renew rental agreement",
+      "context_json": {
+        "customer_name": "Mohit Kumar",
+        "phone": "+91 9004523829",
+        "property_address": "Sector 62, Noida",
+        "current_rent": "25000",
+        "new_rent": "27000",
+        "renewal_date": "2025-12-20",
+        "lease_period": "11 months",
+        "landlord_name": "Mr. Gupta"
+      }
+    },
+    {
+      "name": "Property Tax Reminder",
+      "language_style": "pure Hindi",
+      "call_purpose": "Property tax payment reminder",
+      "context_json": {
+        "customer_name": "सुरेश गुप्ता",
+        "phone": "+91 9004523829",
+        "property_address": "Civil Lines, Delhi",
+        "tax_amount": "18500",
+        "due_date": "2025-12-31",
+        "property_id": "DL-CL-2345",
+        "discount_available": "10% छूट 15 दिसंबर तक"
+      }
+    },
+    {
+      "name": "New Property Launch",
+      "language_style": "simple Hinglish",
+      "call_purpose": "Invite for new property launch event",
+      "context_json": {
+        "customer_name": "Aditya Singh",
+        "phone": "+91 9004523829",
+        "project_name": "Green Valley Residency",
+        "location": "Whitefield, Bangalore",
+        "launch_date": "2025-12-14",
+        "launch_time": "6:00 PM",
+        "property_types": "2BHK, 3BHK, 4BHK",
+        "starting_price": "60 Lakh",
+        "venue": "Taj Hotel, Bangalore"
+      }
+    },
+    {
+      "name": "Property Valuation",
+      "language_style": "Indian English",
+      "call_purpose": "Schedule property valuation for home loan",
+      "context_json": {
+        "customer_name": "Kavita Joshi",
+        "phone": "+91 9004523829",
+        "property_address": "Viman Nagar, Pune",
+        "valuation_date": "2025-12-11",
+        "bank_name": "HDFC Bank",
+        "loan_amount": "75 Lakh",
+        "valuer_name": "Mr. Deshmukh"
+      }
+    },
+    {
+      "name": "Property Maintenance",
+      "language_style": "simple Hinglish",
+      "call_purpose": "Society maintenance charges due",
+      "context_json": {
+        "customer_name": "Ravi Menon",
+        "phone": "+91 9004523829",
+        "society_name": "Palm Residency",
+        "flat_number": "B-302",
+        "maintenance_amount": "8500",
+        "due_date": "2025-12-05",
+        "pending_months": "2 months",
+        "location": "Kochi, Kerala"
+      }
+    },
+    {
+      "name": "Property Investment Opportunity",
+      "language_style": "Indian English",
+      "call_purpose": "Discuss investment opportunity in commercial property",
+      "context_json": {
+        "customer_name": "Deepak Malhotra",
+        "phone": "+91 9004523829",
+        "property_type": "Commercial Office Space",
+        "location": "Cyber City, Gurgaon",
+        "carpet_area": "2500 sq ft",
+        "price": "3.5 Crore",
+        "expected_rental_yield": "8% per annum",
+        "possession": "Ready to move"
+      }
+    }
+  ]
+}
